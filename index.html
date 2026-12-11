@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOSSIER // PENTAKILLcommander // RO-INTEL FILE 2020-2026</title>
+<style>
+  @font-face {
+    font-family: 'Redaction 50';
+    src: local('Redaction 50'), local('Redaction50-Regular'), url('Redaction50-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-radius: 0 !important;
+    -webkit-font-smoothing: none !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    font-smooth: never !important;
+    text-rendering: optimizeSpeed !important;
+    image-rendering: pixelated !important;
+    font-family: 'Redaction 50', 'Courier New', Courier, monospace !important;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #050505;
+    color: #c8c8c8;
+    font-size: 15px;
+    line-height: 1.35;
+  }
+
+  body {
+    background-image: repeating-linear-gradient(
+      0deg,
+      #050505,
+      #050505 2px,
+      #0b0b0b 2px,
+      #0b0b0b 4px
+    );
+    padding: 16px 8px;
+  }
+
+  .dossier-frame {
+    width: 780px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #0c0c0c;
+    border: 3px solid #7a7a7a;
+    outline: 1px solid #3a3a3a;
+    outline-offset: 3px;
+    padding: 12px;
+  }
+
+  .classification-bar {
+    background-color: #1a0000;
+    color: #ff3b3b;
+    border: 2px solid #ff3b3b;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 3px;
+    padding: 4px;
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+    background-color: #080808;
+  }
+
+  th, td {
+    border: 1px solid #5e5e5e;
+    padding: 6px 8px;
+    vertical-align: top;
+    text-align: left;
+  }
+
+  th {
+    background-color: #181818;
+    color: #4ef59e;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .mugshot-cell {
+    width: 215px;
+    text-align: center;
+    background-color: #000000;
+  }
+
+  .mugshot-box {
+    border: 2px inset #666666;
+    background-color: #000000;
+    padding: 4px;
+    margin-bottom: 6px;
+  }
+
+  .mugshot-box img {
+    display: block;
+    width: 180px;
+    height: auto;
+    margin: 0 auto;
+    filter: contrast(115%);
+  }
+
+  .stamp {
+    display: inline-block;
+    border: 2px solid #ff3b3b;
+    color: #ff3b3b;
+    padding: 2px 6px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 4px;
+  }
+
+  .redacted {
+    background-color: #d4d4d4;
+    color: #d4d4d4;
+    cursor: pointer;
+    padding: 0 3px;
+    user-select: none;
+    border: 1px solid #ffffff;
+  }
+
+  .redacted.revealed {
+    background-color: #1c1c1c;
+    color: #4ef59e;
+    border: 1px dashed #4ef59e;
+  }
+
+  .btn-90s {
+    background-color: #222222;
+    color: #e0e0e0;
+    border-top: 2px solid #777777;
+    border-left: 2px solid #777777;
+    border-right: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    padding: 3px 10px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .btn-90s:active {
+    border-top: 2px solid #000000;
+    border-left: 2px solid #000000;
+    border-right: 2px solid #777777;
+    border-bottom: 2px solid #777777;
+  }
+
+  hr.crude-rule {
+    border: 0;
+    border-top: 2px dashed #555555;
+    margin: 12px 0;
+  }
+
+  marquee {
+    background-color: #111111;
+    border: 1px solid #444444;
+    color: #4ef59e;
+    padding: 2px 0;
+    margin-bottom: 10px;
+    font-size: 13px;
+  }
+
+  .footer-bar {
+    font-size: 12px;
+    color: #888888;
+    border-top: 1px solid #444444;
+    padding-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="dossier-frame">
+  <div class="classification-bar">TOP SECRET // RO-INTEL // NOFORN // EYES ONLY</div>
+
+  <marquee scrollamount="4" behavior="scroll">*** WARNING: UNAUTHORIZED ACCESS TO SUBJECT FILE [PENTAKILLcommander] IS LOGGED *** CLICK WHITE BARS TO DECLASSIFY ***</marquee>
+
+  <!-- HEADER & SUBJECT BIO TABLE -->
+  <table>
+    <tr>
+      <th colspan="2">SECTION I: SUBJECT IDENTIFICATION &amp; METADATA</th>
+    </tr>
+    <tr>
+      <td class="mugshot-cell">
+        <div class="mugshot-box">
+          <!-- Ensure image_e9aac1.png is in D:\Files\Coding\ropoliticianwebsite\ -->
+          <img src="pentakwoi.png" alt="SUBJECT VISUAL CAPTURE">
+        </div>
+        <div class="stamp">ACTIVE ASSET</div>
+        <br><br>
+        <button class="btn-90s" id="toggleAllBtn" type="button">[DECLASSIFY ALL]</button>
+      </td>
+      <td>
+        <table>
+          <tr>
+            <td width="36%"><b>PRIMARY HANDLE:</b></td>
+            <td>PENTAKILLcommander</td>
+          </tr>
+          <tr>
+            <td><b>KNOWN ALIASES:</b></td>
+            <td><span class="redacted">odiqnbals / diqorum</span></td>
+          </tr>
+          <tr>
+            <td><b>ACTIVE SINCE:</b></td>
+            <td>CY 2020 (6+ YEARS CONTINUOUS OPS)</td>
+          </tr>
+          <tr>
+            <td><b>PRIMARY FRONT:</b></td>
+            <td>MORISBOX / MORISBLOX MEDIA (MAURITIUS RO-NATION)</td>
+          </tr>
+          <tr>
+            <td><b>THEATER OF OPS:</b></td>
+            <td>RO-NATIONS // RO-MILITARY // DISCORD DIPLOMACY</td>
+          </tr>
+          <tr>
+            <td><b>CLEARANCE:</b></td>
+            <td><span class="redacted">LEVEL-4 MEDIA &amp; COMMAND</span></td>
+          </tr>
+        </table>
+        <p style="margin: 6px 0 0 0;"><b>ASSESSMENT:</b> Veteran Ro-Nation &amp; Ro-Military operator active since 2020. Currently directs dual-wing media, event production, and <span class="redacted">narrative lobbying</span> inside the Mauritius Ro-Nation sector.</p>
+      </td>
+    </tr>
+  </table>
+
+  <hr class="crude-rule">
+
+  <!-- SECTION 2: OPERATIONAL HISTORY / EXPERIENCE -->
+  <table>
+    <tr>
+      <th colspan="3">SECTION II: CHRONOLOGICAL SERVICE &amp; MEDIA RECORD</th>
+    </tr>
+    <tr>
+      <td width="20%"><b>PERIOD</b></td>
+      <td width="30%"><b>ENTITY / SECTOR</b></td>
+      <td width="50%"><b>OPERATIONAL BRIEF</b></td>
+    </tr>
+    <tr>
+      <td>2026 - PRESENT</td>
+      <td>MORISBOX MEDIA<br>(MAURITIUS SECTOR)</td>
+      <td>Founder &amp; Executive Producer. Operates dual-wing media syndicate: high-retention game nights &amp; talent shows alongside <span class="redacted">aggressive political press coverage &amp; flash-event drama</span>.</td>
+    </tr>
+    <tr>
+      <td>2022 - PRESENT</td>
+      <td>VARIOUS RO-NATIONS<br>(MULTI-SERVER)</td>
+      <td>Served across legislative, cabinet, and party-machine apparatuses. Managed coalition messaging, crisis spin, and <span class="redacted">backchannel server-activity retention</span>.</td>
+    </tr>
+    <tr>
+      <td>2020 - 2024</td>
+      <td>RO-MILITARY &amp; LINE<br>REGIMENTS (UNSPECIFIED)</td>
+      <td>Enlisted through NCO/officer billets across historical &amp; modern military groups. Executed rally attendance drills, discipline enforcement, and <span class="redacted">raid/skirmish coordination</span>.</td>
+    </tr>
+  </table>
+
+  <!-- SECTION 3: CAPABILITIES & CLEARANCES -->
+  <table>
+    <tr>
+      <th colspan="2">SECTION III: FIELD CAPABILITIES &amp; TECHNICAL ASSETS</th>
+    </tr>
+    <tr>
+      <td width="50%">
+        <b>MEDIA &amp; PSYOPS (MORISBOX)</b>
+        <ul style="margin: 4px 0; padding-left: 18px;">
+          <li>Dual-wing programming (Entertainment + Hard News)</li>
+          <li>Flash-event coverage &amp; mockumentary production</li>
+          <li><span class="redacted">Competitive news-monopoly displacement</span></li>
+          <li>Staff recruitment &amp; field correspondent management</li>
+        </ul>
+      </td>
+      <td width="50%">
+        <b>COMMAND &amp; TECHNICAL</b>
+        <ul style="margin: 4px 0; padding-left: 18px;">
+          <li>OBS Studio &amp; Kdenlive rapid clip editing</li>
+          <li>Discord server architecture &amp; permissions</li>
+          <li><span class="redacted">Cartography, custom flags &amp; infographics</span></li>
+          <li>Multi-year Ro-Military drill &amp; chain-of-command</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  <!-- SECTION 4: FIELD NOTES / APPENDIX -->
+  <table>
+    <tr>
+      <th>SECTION IV: ANALYST INTERCEPT NOTES</th>
+    </tr>
+    <tr>
+      <td>
+        <p style="margin: 0 0 6px 0;">&gt; NOTE 01: Subject pivots seamlessly between straight-faced parliamentary procedure and deadpan community entertainment to keep server player-counts alive during admin downtime.</p>
+        <p style="margin: 0 0 6px 0;">&gt; NOTE 02: <span class="redacted">Morisbox entertainment wing functions as public goodwill cover for political press leverage.</span></p>
+        <p style="margin: 0;">&gt; NOTE 03: Six-year continuous footprint across Roblox geopolitical and military subcultures without major inactivity decay.</p>
+      </td>
+    </tr>
+  </table>
+
+  <div class="footer-bar">
+    <span>FILE TIMESTAMP: <span id="clock">LOADING...</span></span>
+    <span>FORM 90-RO // DO NOT DISTRIBUTE</span>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var redactedBlocks = document.querySelectorAll('.redacted');
+    var toggleAllBtn = document.getElementById('toggleAllBtn');
+    var allRevealed = false;
+
+    for (var i = 0; i < redactedBlocks.length; i++) {
+      redactedBlocks[i].addEventListener('click', function () {
+        this.classList.toggle('revealed');
+      });
+    }
+
+    toggleAllBtn.addEventListener('click', function () {
+      allRevealed = !allRevealed;
+      toggleAllBtn.textContent = allRevealed ? '[REDACT ALL]' : '[DECLASSIFY ALL]';
+      for (var j = 0; j < redactedBlocks.length; j++) {
+        if (allRevealed) {
+          redactedBlocks[j].classList.add('revealed');
+        } else {
+          redactedBlocks[j].classList.remove('revealed');
+        }
+      }
+    });
+
+    var clockEl = document.getElementById('clock');
+    function updateClock() {
+      var now = new Date();
+      clockEl.textContent = now.toISOString().replace('T', ' ').substring(0, 19) + 'Z';
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+  })();
+</script>
+
+</body>
+</html>
